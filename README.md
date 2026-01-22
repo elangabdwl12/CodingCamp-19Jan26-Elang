@@ -2,7 +2,7 @@
 
 Ini adalah **Mini Project** yang dibuat sebagai bagian dari tugas *Software Engineering Coding Camp*. Aplikasi ini berfungsi untuk mencatat, mengelola, dan memantau daftar tugas harian dengan antarmuka yang bersih dan mudah digunakan.
 
-🔗 **Live Demo:** [Klik di sini untuk mencoba aplikasi](https://ElangUye12.github.io/CodingCamp-19Jan26-Elang/)
+🔗 **Live Demo:** [Klik di sini untuk mencoba aplikasi]( https://elangabdwl12.github.io/CodingCamp-19Jan26-Elang/)
 
 ## Fitur Utama ✨
 
