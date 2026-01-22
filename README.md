@@ -1,4 +1,4 @@
-# Todo List Webite 📝
+# Todo List Website 📝
 
 Ini adalah **Mini Project** yang dibuat sebagai bagian dari tugas *Software Engineering Coding Camp*. Aplikasi ini berfungsi untuk mencatat, mengelola, dan memantau daftar tugas harian dengan antarmuka yang bersih dan mudah digunakan.
 
