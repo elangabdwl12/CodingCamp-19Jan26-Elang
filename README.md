@@ -17,16 +17,3 @@ Sesuai dengan instruksi tugas, aplikasi ini memiliki fitur lengkap:
     * **Hapus Semua (Delete All)** untuk membersihkan daftar sekaligus.
 6.  **Desain Responsif:** Tampilan tetap rapi baik di Laptop maupun HP.
 
-## Struktur Folder 📂
-
-Project ini disusun mengikuti aturan struktur file yang diminta:
-
-```text
-CodingCamp-19Jan26-Elang
-│
-├── index.html        # Kerangka utama aplikasi
-├── css
-│   └── style.css     # Styling tampilan (Vanilla CSS)
-├── js
-│   └── script.js     # Logika aplikasi (Vanilla JS)
-└── README.md         # Dokumentasi project
